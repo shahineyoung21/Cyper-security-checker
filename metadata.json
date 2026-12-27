@@ -1,0 +1,8 @@
+{
+  "name": "Remix Cybersecurity_Department",
+  "description": "Imported from GitHub: shahineyoung21/Cybersecurity_Department",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "memory": [
+    {
+      "emotion": "farah",
+      "value": 1
+    },
+    {
+      "emotion": "longing",
+      "value": 1
+    },
+    {
+      "emotion": "sadness",
+      "value": 0
+    },
+    {
+      "emotion": "calm",
+      "value": 0
+    }
+  ]
+}
